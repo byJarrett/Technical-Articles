@@ -1,6 +1,6 @@
-*This was originally published on 2025.02.12 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-ii-bfecd8519461) .
+*This was originally published on 2025.02.12 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-ii-bfecd8519461)*.
 
-![[grand-challenges-ai.png]]
+![Hero](/Assets/grand-challenges-ai.png)
 
 
 **Artificial Intelligence User Interfaces**

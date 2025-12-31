@@ -1,6 +1,6 @@
-*This was originally published on 2025.02.10 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-i-227dd80fc59d) .
+*This was originally published on 2025.02.10 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-i-227dd80fc59d)*.
 
-![[grand-challenges-dataviz.png]]
+![Hero](/Assets/grand-challenges-dataviz.png)
 **Digital design is in a good place as a practice and craft.**
 
 There are well-established patterns, guides, recipes, and abundant educational resources. Standards and uniformity exist where needed while leaving space for creativity and experimentation. Reflecting on the progress of digital design and the possible futures ahead exposes many remaining user experience challenges and uncertainties for designers, technologists, and product managers to wrestle with.

@@ -1,6 +1,6 @@
-*This was originally published on 2025.02.18 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-iii-9dd59e4b85fc) .
+*This was originally published on 2025.02.18 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-iii-9dd59e4b85fc)*.
 
-![[grand-challenges-enterprise-software.png]]
+![Hero](Assets/grand-challenges-enterprise-software.png)
 
 **Enterprise Software**
 The Grand Challenge of enterprise software is not directly a design problem but one of poor decision-making (a product problem), which adversely affects a product’s potential and quality. The challenge is steering stakeholders and decision-makers toward better decisions on strategy, goals, feature sets, priorities, and timelines; otherwise, the result is lots of vaporware, failed pilots, and technical debt. Product and project success depends on quality decision-making, and an apparent reason for failure is when there is no formal product management. Too often, design or technical leads filling the gap are underqualified, overloaded with too many other obligations to do the job properly, or both. Poorly executed product management is better than the worst case, which is none at all. We can do better.

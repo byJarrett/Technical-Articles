@@ -1,8 +1,9 @@
 **Balancing Futurism and Product Realization**
 
-*This was originally published on 2024.03.27 on [**Medium** by **argo design**](https://argodesign.medium.com/abandoned-and-stuck-in-the-future-dda54bce06d3) .
+*This was originally published on 2024.03.27 on [**Medium** by **argo design**](https://argodesign.medium.com/abandoned-and-stuck-in-the-future-dda54bce06d3)*.
 
-![[abandoned-and-stuck-00-hero.png]]
+![Hero](/Assets/abandoned-and-stuck-00-hero.png)
+
 There is a psychological condition called _transoptimiafuturostrandufication_, which is when hopeful clarity of the future turns to errant feelings of discombobulation and directionlessness. I know this, having read a white paper (from a near possible future) where researchers studied product development during the era spanning the early .com boom to the sixth AI winter but just before the release of the first giga-qubit micro-quantum computer. In this period, digital computers and software practices domesticated product development and spawned the aforementioned malaise among companies hoping to transform their business or invent the next big thing.
 
 Back in the present, I assert that the short history of digital products is littered with duds. Product development is hard; failure is common. The best aspirations of startups with disruptive ideas and enterprises keen to transform and innovate more often lead only to burnt cookies. Thankfully, we are not forced to taste (most of) them, nor do they consume space.

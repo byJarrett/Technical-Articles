@@ -1,6 +1,6 @@
 **At its best, sensing not only provides greater context to our stories, but actively enhances our narratives.**
 
-*This was originally published on 2014.07.28 in **design mind** by **frog design** .  The original version is available on [the Internet Archive](https://web.archive.org/web/20141022024910/http://designmind.frogdesign.com/articles/finding-meaning-enriching-our-stories-with-sensing.html).
+*This was originally published on 2014.07.28 in **design mind** by **frog design** .  The original version is available on [the Internet Archive](https://web.archive.org/web/20141022024910/http://designmind.frogdesign.com/articles/finding-meaning-enriching-our-stories-with-sensing.html)*.
 
 
 The morning sunshine creeps through the closed bedroom blinds. You begin to wake up. You rise, dress, and head out for a jog. Upon returning you shower, feed the dog, eat breakfast, and then leave for work.

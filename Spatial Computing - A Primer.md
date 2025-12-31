@@ -1,9 +1,9 @@
 **Setting the terms of a new world**
 
-*This was originally published on 2022.09.01 on [**Medium** by **argo design**](https://argodesign.medium.com/spatial-computing-a-primer-b7df9da6f663) .
+*This was originally published on 2022.09.01 on [**Medium** by **argo design**](https://argodesign.medium.com/spatial-computing-a-primer-b7df9da6f663)*.
 
 
-![[spatial-computing-primer-00-hero.png]]
+![Hero](/Assets/spatial-computing-primer-00-hero.png)
 One of the most important tasks in shaping a new pattern of computing is to define its parameters. With so many new technologies in development, it’s vital to establish set terms. With solid guideposts in place, we can dive deeper into how these technologies are being used in the real world — and how far they can take us into the future.
 
 **Spatial Computing**

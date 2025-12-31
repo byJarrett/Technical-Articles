@@ -1,6 +1,6 @@
-*This was originally published on 2025.02.28 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-v-f67f5ae83038) .
+*This was originally published on 2025.02.28 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-v-f67f5ae83038)*.
 
-![[grand-challenges-spatial-computing.png]]
+![Hero](/Assets/grand-challenges-spatial-computing.png)
 
 
 **Spatial Computing / Extended Reality**

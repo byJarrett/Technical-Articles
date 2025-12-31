@@ -1,6 +1,6 @@
-*This was originally published on 2025.02.26 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-iv-75f61fc78f5c) .
+*This was originally published on 2025.02.26 on [**Medium** by **argo design**](https://argodesign.medium.com/grand-challenges-for-digital-design-part-iv-75f61fc78f5c)*.
 
-![[grand-challenges-tech-problems.png]]
+![Hero](/Assets/grand-challenges-tech-problems.png)
 
 **Technical Problem Spaces**
 Designing with technology is ubiquitous to the point we just call it design. Designing for technology is a grand challenge. When designing with technology, technology is a material used to create a thing, service, or product for some subject domain or problem space. A comparative analogy is designing a chair using wood, plastic, or metal as the materials. For digital products and experiences, computers, programming languages, solution architectures, and application frameworks are the material. When designing with technology the focus is on the subject domain and problem space, not the material. When designing for technology, the material is the subject matter.

@@ -1,4 +1,4 @@
-*This was originally published on 2023.12.21 in [**TechCrunch**](https://techcrunch.com/2023/12/21/a-provocative-role-for-technologists-in-product-innovation/).
+*This was originally published on 2023.12.21 in [**TechCrunch**](https://techcrunch.com/2023/12/21/a-provocative-role-for-technologists-in-product-innovation/)*.
 
 
 Product design is in a moment of profound change and redefinition as technologies like artificial intelligence (AI) and spatial computing dramatically affect computing experiences. AI, especially, may have only minor impacts on interface design but will significantly impact the holistic product or ecosystem experience. Spatial computing, on the other hand, will change human-computer interactions and unmoor our understanding of what a computer is.

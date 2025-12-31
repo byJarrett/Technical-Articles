@@ -1,4 +1,4 @@
-*This was originally published on 2024.07.18 [by **AR Insider**](https://arinsider.co/2024/07/18/whats-behind-the-rise-of-enterprise-game-studios/) .
+*This was originally published on 2024.07.18 [by **AR Insider**](https://arinsider.co/2024/07/18/whats-behind-the-rise-of-enterprise-game-studios/)*.
 
 Enterprises of all shapes, sizes, and industries are building internal game studios. The thought “enterprise game studios creating enterprise games” is perplexing and might cause your head to tilt and your nose to scrunch. However, they are the new incarnation of the innovation lab, building spatial computing applications instead of Web 2.0, touch interfaces, and mobile apps. Spatial computing, alternatively known as extended reality (XR), faces more significant challenges than other technologies due to its entangled relationship and shared technology stack with the video game industry. Resolving this inelegant pairing is imperative to realize the potential value spatial computing inarguably offers enterprises.
 

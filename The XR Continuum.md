@@ -1,19 +1,20 @@
 *This was originally published on 2023.02.07 in [**Venture Beat**](https://venturebeat.com/virtual/why-you-should-embrace-the-extended-reality-continuum).
 
-![[xr-continuum-00-hero.png]]
+![Hero](/Assets/xr-continuum-00-hero.png)
+
 The emerging technologies of mixed reality (MR) and virtual reality (VR) are afroth with specialized terminology. Beyond MR and VR, this technology space includes terms like augmented reality, augmented virtuality, extended reality, spatial computing, wearable computing, ubiquitous computing and metaverse. By the time you read this, there may be more.
 
 Any “digital realities” discussion obliges a commitment to define terms and contexts. The surfeit of terms can be laboriously exhausting to understand and erode the excitement and interest of the curious outside of innovators and early adopters.
 
 MR and VR are destined to merge into a single entity and are already slowly converging. We should reflect this when speaking about the technology space by being concise when referencing the general and intentional and when diving into nuances.
 
-Luckily, we already have a way of taming the jargon and do not need to expand the already unwieldy lexicon. [Extended reality (XR)](https://venturebeat.com/virtual/extended-reality-tactics-benefit-marketing-strategy/) is the consensus term for “all real-and-virtual combined environments and human-machine interactions.”
+Luckily, we already have a way of taming the jargon and do not need to expand the already unwieldy lexicon. Extended reality (XR) is the consensus term for “all real-and-virtual combined environments and human-machine interactions.”
 
 ## The extended reality continuum
 
 The reality-virtuality continuum describes a digital reality space with endpoints of reality and virtual reality. Mixed reality is the spectrum between the endpoints. From a contemporary perspective, there are clear boundaries between reality and MR, and reality and VR. The MR spectrum is naturally and unreconcilably fuzzy and without well-defined boundaries. Reality and VR are discrete states, but MR is a non-linear gradient.  
 
-![[xr-continuum-01.png]]
+![Image](/Assets/xr-continuum-01.png)
 
 Extended reality is the spectrum from MR up to and including VR, or from another perspective, it is the reality-virtuality continuum excluding reality.  We can call this subset of the reality-virtuality continuum the extended reality continuum.
 
@@ -25,7 +26,7 @@ It is interesting to imagine that the distinction between MR and VR may not alwa
 
 For the sake of exploration, let us assume hardware and software exist to support both high-quality MR and VR experiences. The form factor is immaterial, but to aid the imagination, think of Geordi La Forge’s visor (_Star Trek: The Next Generation_), any helmeted character in _Star Wars_ (Darth Vader, the Mandalorian, stormtroopers), or an implanted device (contact lens or eye replacements) like in _Black Mirror’s_ “The Entire History of You” (S1E3).
 
-Several questions immediately arise when considering the impact of multidimensional extended reality on experience design. What are the benefits and detriments of an experience having multiple postures in the XR continuum? Can a single experience successfully go back and forth between MR and VR? Can a single experience successfully cover multiple stops in the MR spectrum? How do we design MR experiences that are actual [augmented reality](https://venturebeat.com/business/anima-launches-onlybots-augmented-reality-digital-pets/)? Where in the XR continuum is the best experience for my users and their problem space?
+Several questions immediately arise when considering the impact of multidimensional extended reality on experience design. What are the benefits and detriments of an experience having multiple postures in the XR continuum? Can a single experience successfully go back and forth between MR and VR? Can a single experience successfully cover multiple stops in the MR spectrum? How do we design MR experiences that are actual augmented reality? Where in the XR continuum is the best experience for my users and their problem space?
 
 Here are some of my early speculative thoughts. Designers should declare to be either MR or VR and stay true to that posture, but this thinking should be challenged and validated. Switching between MR and VR, if possible, will likely be through well-defined modalities, or shift so slowly that the user is unaware of any change. However, attempting to be both MR and VR within the same experience is probably a design trap.
 

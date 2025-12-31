@@ -1,5 +1,5 @@
 
-*This was originally published on 2022.07.28 in [**Venture Beat**](https://venturebeat.com/virtual/spatial-computing-has-a-3d-problem).
+*This was originally published on 2022.07.28 in [**Venture Beat**](https://venturebeat.com/virtual/spatial-computing-has-a-3d-problem)*.
 
 Specifically, there is too much 3D and not enough 2D.
 
@@ -8,7 +8,8 @@ Before exploring this seemingly contradictory problem, let us align on semantics
 In contrast, Virtual Reality (VR) replaces the physical environment with a digital environment.
 
 It is easy to blur the line between VR and spatial computing, as three-dimensional space strongly defines both. This shared trait too easily becomes the dominating focus. VR is about highly immersive digital experiences, which require 3D content to achieve the target depth and absorption.
-![[spatial-computing-3d-problem-01.png]]
+
+![Image](/Assets/spatial-computing-3d-problem-01.png)
 ## Prudent use of 3D
 
 With spatial computing, this maxim is not necessarily true, and too often, 3D content carelessly overwhelms the experience. Three-dimensional content can be extremely valuable when used with the purpose of adding meaning or an enlightening perspective.
@@ -37,7 +38,8 @@ Understandably, 2D is considered boring and uncool. Compared to ray-tracing grap
 
 However, we cannot get lost in the excitement of blending digital and physical worlds inspired by movies and sci-fi novels. Spatial computing creators must design experiences to the strengths and nature of the medium. Most importantly, they must provide functional value to the user and respect universal user-experience precedence.
 
-![[Spatial-Computing-3d-problem-02.jpg]]
+
+![Image](/Assets/Spatial-Computing-3d-problem-02.jpg)
 
 There are other practical and economic reasons for favoring 2D digital content — 3D content is expensive to create. Generally, it is expensive to create spatial computing experiences, and digital 3D content considerably inflates costs while not always adding value or an improved experience. The two factors driving the high cost of building spatial computing experiences are talent and tooling.
 
